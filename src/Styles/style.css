@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f7fb;
+}
+
+.container {
+    max-width: 420px;
+    margin: 40px auto;
+}
+
+.toggle {
+    display: flex;
+    background: #eaeaea;
+    border-radius: 30px;
+    padding: 4px;
+    margin-bottom: 20px;
+}
+
+.toggle button {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.toggle .active {
+    background: #2f5bea;
+    color: #fff;
+}
+
+.dropdown {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card {
+    background: #fff;
+    padding: 14px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.title {
+    font-weight: 600;
+}
+
+.count {
+    color: #666;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+}
+
+
+.date-wrapper {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.date-header {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+.arrow.rotate {
+    transform: rotate(180deg);
+}
+
+.date-list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.date-item {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 14px 16px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.date-item:hover {
+    background: #f5f7ff;
+}
+
+.date-item.active {
+    color: #2f5bea;
+}
