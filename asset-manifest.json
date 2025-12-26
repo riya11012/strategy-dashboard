@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/strategy-dashboard/static/css/main.837fc605.css",
+    "main.js": "/strategy-dashboard/static/js/main.fca9ecd4.js",
+    "static/js/453.126c5e16.chunk.js": "/strategy-dashboard/static/js/453.126c5e16.chunk.js",
+    "index.html": "/strategy-dashboard/index.html",
+    "main.837fc605.css.map": "/strategy-dashboard/static/css/main.837fc605.css.map",
+    "main.fca9ecd4.js.map": "/strategy-dashboard/static/js/main.fca9ecd4.js.map",
+    "453.126c5e16.chunk.js.map": "/strategy-dashboard/static/js/453.126c5e16.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.837fc605.css",
+    "static/js/main.fca9ecd4.js"
+  ]
+}
